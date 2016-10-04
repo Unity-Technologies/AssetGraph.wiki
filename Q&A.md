@@ -29,5 +29,3 @@ To specify target, use **-target** argument with target name. Acceptable target 
 
 ### When building asset bundles with AssetBundleGraphTool, Unity keep asking me if I want to save files. How can I turn this off?
 You can turn it off from Preference Window by unchecking **"Verify Saving Assets"**.
-
-![pref-turnoff.png](https://bitbucket.org/repo/9r5oK6/images/616568653-pref-turnoff.png)
