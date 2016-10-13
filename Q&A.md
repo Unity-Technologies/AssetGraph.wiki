@@ -20,7 +20,6 @@ You can create command line tool by selecting **Menu>Window>AssetBundleGraph>Cre
 
 After creating command line tool, you can build your asset bundle like this:
 ```
-#!c#
 $> sh -e buildassetbundle.sh -target WebGL
 ```
 
