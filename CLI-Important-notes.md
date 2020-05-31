@@ -1,5 +1,9 @@
-CLI Important notes:
+# CLI Important notes:
 
 To execute an graph, use -graph
+
 e.g.
--graph Assets\PipelineGraph.asset
+
+`-graph Assets\PipelineGraph.asset`
+
+***
