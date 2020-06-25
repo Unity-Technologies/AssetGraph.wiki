@@ -1,7 +1,7 @@
 ## Quick Q & A 
 
 ### Is this tool in production?
-AssetGraph is in preview phase. However if you find the tool useful, please give a try and let us hear what you think.
+AssetGraph is in preview phase. Please give us bug reports and suggestions if you find any.
 
 ### Which version of Unity should I use?
 AssetGraph is supported on 2018.4 LTS or higher.
