@@ -1,19 +1,19 @@
 ## Quick Q & A 
 
 ### Is this tool in production?
-AssetBundleGraphTool is currently in experimental/prototype phase. However if you find the tool useful, please give a try and let us hear what you think.
+AssetGraph is in preview phase. However if you find the tool useful, please give a try and let us hear what you think.
 
 ### Which version of Unity should I use?
-The tool is developed for 5.4 or higher.
+AssetGraph is supported on 2018.4 LTS or higher.
 
 ### Can I mix this tool with current inspector-based asset bundle build settings?
-Yes. AssetBundleGraphTool does not change any assetBundle settings of existing assets, so you can combine with current configuration. However, both ImportSetting and Modifier node may change asset configuration which may give you a side effects. Please use them with caution.
+Yes. AssetGraph does not change any assetBundle settings of existing assets, so you can combine with current configuration. However, both ImportSetting and Modifier node may change asset configuration which may give you a side effects. Please use them with caution.
 
-### Where is the example I can find?
-Check out [example branch](https://github.com/unity3d-jp/AssetGraph/tree/example) for the example usage. The branch is also useful how it can be worked along with [AssetBundleManager](https://unity3d.com/jp/learn/tutorials/topics/scripting/assetbundles-and-assetbundle-manager). ([AssetStore](https://www.assetstore.unity3d.com/#!/content/45836)).
+### Can I use this with Addressables?
+Yes, AssetGraph supports Addressables 1.6 or later.
 
-### Can I use this with AssetBundleManager found at Learn page?
-Certainly! Check out [example branch](https://github.com/unity3d-jp/AssetGraph/tree/example) for the AssetBundleManager integration.
+### Can I use this with AssetBundleManager?
+Yes, AssetGraph supports AssetBundleManager 1.7.0 or later.
 
 ### Can I use this with command line?
 You can create command line tool by selecting **Menu>Window>AssetBundleGraph>Create CUI Tool**. Tool will be generated under Assets/AssetBundleGraph/Editor/Generated/CUI. 
